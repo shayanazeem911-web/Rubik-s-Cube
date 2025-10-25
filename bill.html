@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnCubing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      background-color: #f9f9f9;
+      margin: 0;
+    }
+
+    .logo {
+      max-width: 200px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    h1 { font-size: 36px; color: #333; margin-top: 20px; }
+    h2 { font-size: 28px; color: #444; margin-top: 30px; }
+
+    .nav {
+      text-align: center;
+      background-color: #333;
+      padding: 10px 0;
+      margin-bottom: 40px;
+    }
+
+    .nav button {
+      background-color: #444;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      font-size: 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .nav button:hover { background-color: #f44336; }
+
+    .section { display: none; padding: 20px; text-align: center; }
+    .active { display: block; }
+
+    a.read-more {
+      background-color: red;
+      padding: 5px 15px;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    img { margin: 10px; max-width: 100%; height: auto; border-radius: 10px; }
+
+    .video-thumbnail {
+      max-width: 560px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: transform 0.3s;
+    }
+
+    .video-thumbnail:hover { transform: scale(1.05); }
+
+    iframe {
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+      width: 100%;
+      max-width: 560px;
+      height: 315px;
+    }
+
+    p {
+      max-width: 800px;
+      margin: 20px auto;
+      font-size: 16px;
+      color: #333;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    hr { margin: 40px 0; border: 0.5px solid #ccc; }
+  </style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <img src="cube3.png" alt="Cube Logo" class="logo">
+
+  <!-- Navigation -->
+  <div class="nav">
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('services')">Services</button>
+  </div>
+
+  <!-- Home Section -->
+  <div id="home" class="section active">
+    <h1>The World of Rubik’s Cubes</h1>
+    <p>
+      The Rubik’s Cube is more than just a colorful 3D puzzle; it is a fascinating combination of logic, creativity, and problem-solving skill. 
+      Invented by Ernő Rubik in 1974, it has six faces, each painted with a unique color, and each face consists of nine smaller squares. 
+      The goal of the puzzle is to twist and turn the cube until each face shows a single, solid color. 
+      What makes it so captivating is the enormous number of possible combinations — over 43 quintillion! 
+      Solving the cube requires not just memorization but also critical thinking, pattern recognition, and perseverance. 
+      Over the decades, the Rubik’s Cube has grown from a toy on a shelf to a global phenomenon, inspiring competitions, speedcubing communities, and tutorials that help beginners and experts alike improve their skills. 
+      Whether you’re solving it for fun or competing at the highest level, the Rubik’s Cube challenges your mind and sparks your curiosity.
+    </p>
+    <a class="read-more" href="https://www.google.com" target="_blank">Read more</a>
+    <hr>
+    <img src="cube2.png" alt="Rubik's Cube 2">
+    <img src="cube1.jpg" alt="Rubik's Cube 1">
+  </div>
+
+  <!-- About Section -->
+  <div id="about" class="section">
+    <h1>About Rubik’s Cube</h1>
+    <p>
+      The Rubik’s Cube is a three-dimensional combination puzzle that tests both intelligence and patience. 
+      Each cube has six faces with different colors, and the puzzle can be twisted along three axes, creating an almost infinite variety of arrangements. 
+      The cube was invented by Ernő Rubik, a Hungarian architect and professor, to help students understand spatial relationships. 
+      Solving the cube involves a step-by-step approach — from creating the first cross to solving the first two layers (F2L), and finally mastering the last layer. 
+      Today, the cube is not just a toy but a tool to improve memory, problem-solving skills, and cognitive abilities. 
+      Its global popularity has led to the development of speedcubing competitions, online communities, and tutorial videos. 
+      Whether you are a beginner learning the basics or an advanced cuber mastering complex algorithms like CFOP or ZBLL, the Rubik’s Cube offers a journey of continuous learning and mental growth.
+    </p>
+  </div>
+
+  <!-- Services Section -->
+  <div id="services" class="section">
+    <h1>Our Services</h1>
+
+    <!-- Beginner Method -->
+    <h2>Beginner Method</h2>
+    <a href="https://www.youtube.com/playlist?list=PLqrfspOsG9B9xufGrDYqDAFKU65EkZYcF" target="_blank">
+      <img src="https://img.youtube.com/vi/2eS7S5h4xPs/hqdefault.jpg" alt="Beginner Method Playlist" class="video-thumbnail">
+    </a>
+    <p>
+      Our Beginner Method service is designed for those who are completely new to the Rubik’s Cube. 
+      This approach introduces the fundamental concepts of cubing in a simple, easy-to-understand way. 
+      You’ll start by learning how to solve the white cross, move on to placing the corner pieces, and eventually complete the first two layers. 
+      With step-by-step guidance, video tutorials, and practice exercises, even someone who has never touched a cube before can gain confidence and achieve success.
+    </p>
+
+    <!-- CFOP Method -->
+    <h2>CFOP Method</h2>
+    <a href="https://www.youtube.com/playlist?list=PLqrfspOsG9B9HdFkp01xUh257W1Rz8-fy" target="_blank">
+      <img src="https://img.youtube.com/vi/d9W5cK8h8tE/hqdefault.jpg" alt="CFOP Method Playlist" class="video-thumbnail">
+    </a>
+    <p>
+      For cubers looking to improve speed, the CFOP Method is an advanced technique used by professional speedcubers worldwide. 
+      CFOP stands for Cross, F2L (First Two Layers), OLL (Orientation of Last Layer), and PLL (Permutation of Last Layer). 
+      By mastering each step, you can solve the cube in under a minute, or even under 10 seconds for expert cubers. 
+      Our CFOP tutorials guide you through each stage, teaching patterns, algorithms, and strategies to make solving faster and more efficient.
+    </p>
+
+    <!-- ZBLL Method -->
+    <h2>ZBLL Method - Full U ZBLL Playlist</h2>
+    <a href="https://youtube.com/playlist?list=PLtzgFCCOrJUf0L4ulWV51Kp9jEmQDzK_2" target="_blank">
+      <img src="https://img.youtube.com/vi/9Z6bP6N6fLw/hqdefault.jpg" alt="Full U ZBLL Playlist" class="video-thumbnail">
+    </a>
+    <p>
+      This playlist by Max Siauw covers Full U ZBLL with all recognition, memorization, and execution steps across multiple videos.
+    </p>
+  </div>
+
+  <!-- JavaScript to switch sections -->
+  <script>
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+      window.scrollTo(0,0);
+    }
+  </script>
+
+</body>
+</html>
